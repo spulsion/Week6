@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PokeAPI Team Builder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <h1>Pokémon Team Builder</h1>
+
+      <div class="container">
+        <section aria-label="Search">
+          <label for="pokemonNameID">Enter Pokémon Name or ID:</label>
+          <input
+            type="text"
+            id="pokemonNameID"
+            placeholder="name or ID 0-151" />
+          <button id="findBtn" type="button">Find</button>
+          <span id="status" role="status" style="margin-left: 10px"></span>
+        </section>
+
+        <hr />
+
+        <section aria-label="Pokemon Preview">
+          <h2 id="pokeTitle">No Pokémon loaded</h2>
+
+          <div>
+            <img id="pokeImg" alt="" width="200" style="display: none" />
+          </div>
+
+          <div style="margin-top: 10px">
+            <audio id="pokeAudio" controls style="display: none"></audio>
+            <div id="audioNote" style="font-size: 0.9em"></div>
+          </div>
+        </section>
+
+        <hr />
+
+        <section aria-label="Moves">
+          <h3>Choose 4 Moves</h3>
+
+          <div>
+            <label for="move1">Move 1:</label>
+            <select id="move1" disabled></select>
+          </div>
+          <div>
+            <label for="move2">Move 2:</label>
+            <select id="move2" disabled></select>
+          </div>
+          <div>
+            <label for="move3">Move 3:</label>
+            <select id="move3" disabled></select>
+          </div>
+          <div>
+            <label for="move4">Move 4:</label>
+            <select id="move4" disabled></select>
+          </div>
+
+          <div style="margin-top: 10px">
+            <button id="addBtn" type="button" disabled>Add to Team</button>
+            <button id="clearSelectionBtn" type="button" disabled>
+              Clear Selection
+            </button>
+          </div>
+        </section>
+      </div>
+      <hr />
+
+      <section aria-label="Team">
+        <h3>Your Team (max 6)</h3>
+        <div style="margin-bottom: 10px">
+          <button id="clearTeamBtn" type="button">Clear Team</button>
+        </div>
+
+        <div id="teamContainer">No team members yet.</div>
+      </section>
+    </div>
+
+    <script src="script.jsx"></script>
+  </body>
+</html>
